@@ -794,13 +794,25 @@
       "S":"<img src='/assets/extra_tags/380974/S.png' alt='S' />"
     }
   },
+  "214785":{
+    "标签":{
+      "燎源":"<img src='/assets/extra_tags/380974/燎源.png'/>燎源",
+      "锋御":"<img src='/assets/extra_tags/380974/锋御.png'/>锋御"
+    },
+    "阵营":{
+      "罗斯凯利法":"<img src='/assets/extra_tags/380974/罗斯凯利法.png'/>罗斯凯利法"
+    },
+    "稀有度":{
+      "S":"<img src='/assets/extra_tags/380974/S.png' alt='S' />"
+    }
+  },
   "111346":{
     "标签":{
       "电":"<img src='/assets/extra_tags/380974/电.png'/>电",
       "异常":"<img src='/assets/extra_tags/380974/异常.png'/>异常"
     },
     "阵营":{
-      "未名界域":"未名界域"
+      "未名界域":"<img src='/assets/extra_tags/380974/未名界域.png'/>未名界域"
     },
     "稀有度":{
       "S":"<img src='/assets/extra_tags/380974/S.png' alt='S' />"
@@ -812,7 +824,7 @@
       "防护":"<img src='/assets/extra_tags/380974/防护.png'/>防护"
     },
     "阵营":{
-      "未名界域":"未名界域"
+      "未名界域":"<img src='/assets/extra_tags/380974/未名界域.png'/>未名界域"
     },
     "稀有度":{
       "S":"<img src='/assets/extra_tags/380974/S.png' alt='S' />"
