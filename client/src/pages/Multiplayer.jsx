@@ -23,6 +23,7 @@ import CryptoJS from 'crypto-js';
 import axios from 'axios';
 const secret = import.meta.env.VITE_AES_SECRET || 'My-Secret-Key';
 const SOCKET_URL = import.meta.env.VITE_SERVER_URL || 'http://localhost:3000';
+const ROOM_ROUTE_PREFIX = import.meta.env.MODE === 'github-pages' ? `${import.meta.env.BASE_URL}#` : '';
 
 const getStoredAvatarPayload = () => {
   try {
@@ -1518,7 +1519,13 @@ const Multiplayer = () => {
   const handleQuickJoin = async () => {
     try {
       const response = await axios.get(`${SOCKET_URL}/api/quick-join`);
-      window.location.href = `${response.data.url}${langQuery}`;
+      const roomUrl = response.data.url;
+      if (ROOM_ROUTE_PREFIX) {
+        const roomId = new URL(roomUrl).pathname.split('/').at(-1);
+        window.location.href = `${ROOM_ROUTE_PREFIX}/multiplayer/${roomId}${langQuery}`;
+      } else {
+        window.location.href = `${roomUrl}${langQuery}`;
+      }
     } catch (error) {
       if (error.response && error.response.status === 404) {
         alert(error.response.data.error || text.noAvailableRooms);
@@ -1572,7 +1579,7 @@ const Multiplayer = () => {
     sessionStorage.setItem('pendingRoomId', targetRoomId);
     
     // 使用完整页面刷新，确保重置所有状态和 socket 连接
-    window.location.href = `/multiplayer/${targetRoomId}${langQuery}`;
+    window.location.href = `${ROOM_ROUTE_PREFIX}/multiplayer/${targetRoomId}${langQuery}`;
   };
 
   // 创建一个函数显示踢出通知

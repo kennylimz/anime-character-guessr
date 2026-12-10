@@ -1,0 +1,65 @@
+name: Deploy frontend to GitHub Pages
+
+on: workflow_dispatch
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    defaults:
+      run:
+        working-directory: client
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: client/package-lock.json
+
+      - uses: actions/configure-pages@v6
+        id: pages
+
+      - run: npm ci
+
+      - name: Build frontend for Pages
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          VITE_SERVER_URL: ${{ vars.PAGES_SERVER_URL }}
+          VITE_AES_SECRET: ${{ vars.PAGES_CLIENT_AES_KEY }}
+        run: |
+          if [[ "$VITE_SERVER_URL" != https://?* ]]; then
+            echo 'Set PAGES_SERVER_URL to the HTTPS backend URL.' >&2
+            exit 1
+          fi
+          export VITE_SERVER_URL="${VITE_SERVER_URL%/}"
+          npm run build -- --mode github-pages --base "${PAGES_BASE_PATH%/}/"
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: client/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment
