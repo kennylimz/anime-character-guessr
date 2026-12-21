@@ -78,3 +78,5 @@ out
 
 feedbacks.json
 tasks/
+tests/
+*.test.js
