@@ -3,6 +3,12 @@ import { idToTags } from '../data/id_tags.js';
 import { subjectsWithExtraTags } from '../data/extra_tag_subjects.js';
 import { fixImageUrl } from './imageUrl.js';
 import { getBgmApiUrl } from './bgmApi.js';
+import {
+  getPrimarySubjectTypes,
+  resolveSubjectSearchConfig,
+  buildSubjectSearchPayload,
+  formatSubjectSearchResults
+} from './subjectTypes.js';
 
 async function getSubjectDetails(subjectId) {
   try {
@@ -87,19 +93,7 @@ async function getCharacterAppearances(characterId, gameSettings) {
       };
     }
     let filteredAppearances;
-    let bigTypes = [2];
-    if (gameSettings.metaTags.includes('游戏')) {
-      bigTypes = [4];
-    }
-    else if (gameSettings.metaTags.includes('书籍')) {
-      bigTypes = [1];
-    }
-    else if (gameSettings.metaTags.includes('三次元')) {
-      bigTypes = [6];
-    }
-    else if (gameSettings.metaTags.includes('全部')) {
-      bigTypes = [1, 2, 4, 6];
-    }
+    const bigTypes = getPrimarySubjectTypes(gameSettings?.metaTags);
     filteredAppearances = subjectsResponse.data.filter(appearance => 
       (appearance.staff === '主角' || appearance.staff === '配角')
       && bigTypes.includes(appearance.type)
@@ -419,24 +413,13 @@ async function getRandomCharacter(gameSettings) {
     let batchOffset;
     let indexInBatch;
     const buildFilter = (startDate, endDate) => {
-      const primaryTag = gameSettings.metaTags[0];
-      let type = [2];
+      const primaryTag = gameSettings.metaTags?.[0];
+      const type = getPrimarySubjectTypes(gameSettings.metaTags);
       const baseMetaTags = (gameSettings.metaTags || [])
         .filter(tag => tag !== "")
         .filter(tag => !['游戏', '书籍', '三次元', '全部'].includes(tag));
       const metaTags = primaryTag === 'Galgame' ? ['Galgame'] : baseMetaTags;
 
-      if (primaryTag === '书籍') {
-        type = [1];
-      } else if (primaryTag === '游戏') {
-        type = [4];
-      } else if (primaryTag === 'Galgame') {
-        type = [4];
-      } else if (primaryTag === '三次元') {
-        type = [6];
-      } else if (primaryTag === '全部') {
-        type = [1, 2, 4, 6];
-      }
       return {
         "type": type,
         "air_date": [
@@ -798,74 +781,21 @@ async function getIndexInfo(indexId) {
   }
 }
 
-function getPossibleSubjectTypes(gameSettings) {
-  if (!gameSettings) {
-    return [1, 2, 4, 6];
-  }
-
-  const primaryTag = gameSettings.metaTags?.[0] || "";
-
-  if (primaryTag === '书籍') {
-    return [1];
-  }
-  if (primaryTag === '游戏' || primaryTag === 'Galgame') {
-    return [4];
-  }
-  if (primaryTag === '三次元') {
-    return [6];
-  }
-  if (primaryTag === '全部') {
-    return [1, 2, 4, 6];
-  }
-
-  // 二游/米哈游等以游戏为主的目录预设
-  if (gameSettings.useIndex && ['77344', '77186', '76637'].includes(String(gameSettings.indexId))) {
-    return [4, 2];
-  }
-
-  return [2, 4];
-}
-
 async function searchSubjects(keyword, gameSettings = null) {
   try {
-    const types = getPossibleSubjectTypes(gameSettings);
+    const payload = buildSubjectSearchPayload(keyword, gameSettings);
+    if (!payload) {
+      return [];
+    }
 
-    // 查询所有作品类型，统一缓存，避免因只按单类型搜索导致跨模式查询无结果或缓存冲突
-    const response = await axios.post(`${getBgmApiUrl()}/v0/search/subjects`, {
-      keyword: keyword.trim()
-    });
+    const searchConfig = resolveSubjectSearchConfig(gameSettings);
+    const response = await axios.post(`${getBgmApiUrl()}/v0/search/subjects`, payload);
 
     if (!response.data || !response.data.data) {
       return [];
     }
 
-    const typeLabelMap = {
-      1: '书籍',
-      2: '动漫',
-      4: '游戏',
-      6: '三次元'
-    };
-
-    const formatted = response.data.data.map(subject => ({
-      id: subject.id,
-      name: subject.name,
-      name_cn: subject.name_cn,
-      image: fixImageUrl(subject.images?.grid || subject.images?.medium || ''),
-      date: subject.date,
-      type: typeLabelMap[subject.type] || '动漫',
-      rawType: subject.type
-    }));
-
-    // 根据当前模式偏好类型排序，匹配项置顶
-    if (types && types.length > 0) {
-      formatted.sort((a, b) => {
-        const aMatch = types.includes(a.rawType) ? 0 : 1;
-        const bMatch = types.includes(b.rawType) ? 0 : 1;
-        return aMatch - bMatch;
-      });
-    }
-
-    return formatted;
+    return formatSubjectSearchResults(response.data.data, searchConfig, fixImageUrl);
   } catch (error) {
     console.error('Error searching subjects:', error);
     return [];
