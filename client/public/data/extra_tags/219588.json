@@ -8,8 +8,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
@@ -28,9 +30,11 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
-        "属性": {
+        "攻击类型": {
             "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
+        "属性": {
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -48,8 +52,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -66,8 +72,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
@@ -84,8 +92,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -102,8 +112,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -121,8 +133,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
@@ -139,8 +153,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
@@ -159,8 +175,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
         "公会": {
@@ -174,8 +192,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -194,9 +214,11 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
-        "属性": {
+        "攻击类型": {
             "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
+        "属性": {
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -213,8 +235,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -232,8 +256,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -250,8 +276,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -267,8 +295,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
         },
         "公会": {
@@ -283,8 +313,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
@@ -302,8 +334,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
         },
@@ -320,8 +354,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -338,8 +374,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -356,8 +394,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -376,8 +416,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -393,8 +435,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
@@ -411,8 +455,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
@@ -429,8 +475,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
@@ -448,8 +496,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
@@ -465,8 +515,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
@@ -482,8 +534,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
@@ -498,8 +552,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
@@ -517,8 +573,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -535,8 +593,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -553,8 +613,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -572,9 +634,11 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
-        "属性": {
+        "攻击类型": {
             "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
+        "属性": {
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -590,8 +654,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -607,8 +673,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
@@ -624,8 +692,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
@@ -644,8 +714,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -660,8 +732,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
@@ -678,8 +752,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
@@ -696,8 +772,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
         },
         "公会": {
@@ -713,8 +791,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
@@ -730,8 +810,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
@@ -748,8 +830,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -768,8 +852,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
         },
@@ -787,8 +873,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
@@ -808,8 +896,10 @@
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -827,8 +917,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
@@ -846,8 +938,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -863,8 +957,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
         "公会": {
@@ -880,8 +976,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
         "公会": {
@@ -896,8 +994,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
         "公会": {
@@ -912,8 +1012,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -930,8 +1032,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
@@ -949,8 +1053,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
         },
         "公会": {
@@ -966,9 +1072,11 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
-        "属性": {
+        "攻击类型": {
             "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
+        "属性": {
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -986,8 +1094,10 @@
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫",
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
@@ -1003,8 +1113,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
@@ -1021,8 +1133,10 @@
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫",
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风"
@@ -1038,8 +1152,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -1054,9 +1170,11 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
-        "属性": {
+        "攻击类型": {
             "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
+        "属性": {
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -1072,8 +1190,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
@@ -1090,8 +1210,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "风": "<img src='/assets/extra_tags/219588/风.png'/>风",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
@@ -1107,8 +1229,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
         },
@@ -1124,8 +1248,10 @@
         "站位": {
             "前卫": "<img src='/assets/extra_tags/219588/前卫.png'/>前卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
@@ -1140,8 +1266,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗",
             "水": "<img src='/assets/extra_tags/219588/水.png'/>水"
         },
@@ -1156,8 +1284,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
         "公会": {
@@ -1171,8 +1301,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "暗": "<img src='/assets/extra_tags/219588/暗.png'/>暗"
         },
         "公会": {
@@ -1186,8 +1318,10 @@
         "站位": {
             "中卫": "<img src='/assets/extra_tags/219588/中卫.png'/>中卫"
         },
+        "攻击类型": {
+            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理"
+        },
         "属性": {
-            "物理": "<img src='/assets/extra_tags/219588/物理.png'/>物理",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光"
         },
         "公会": {
@@ -1201,8 +1335,10 @@
         "站位": {
             "后卫": "<img src='/assets/extra_tags/219588/后卫.png'/>后卫"
         },
+        "攻击类型": {
+            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法"
+        },
         "属性": {
-            "魔法": "<img src='/assets/extra_tags/219588/魔法.png'/>魔法",
             "光": "<img src='/assets/extra_tags/219588/光.png'/>光",
             "火": "<img src='/assets/extra_tags/219588/火.png'/>火"
         },

@@ -5,21 +5,24 @@
       "B":"<img src='/assets/extra_tags/293554/B.png' alt='B' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "光纹太刀":"<img src='/assets/extra_tags/293554/光纹太刀.png'/>光纹太刀",
       "太刀":"<img src='/assets/extra_tags/293554/太刀.png'/>太刀",
       "封刃太刀":"<img src='/assets/extra_tags/293554/封刃太刀.png'/>封刃太刀",
       "转轮长刃":"<img src='/assets/extra_tags/293554/转轮长刃.png'/>转轮长刃"
     },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+    "效应":{
       "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
       "电束":"<img src='/assets/extra_tags/293554/电束.png'/>电束",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷",
       "黯衍":"<img src='/assets/extra_tags/293554/黯衍.png'/>黯衍"
     },
     "阵营":{
@@ -35,16 +38,17 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "混合":"混合",
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "双枪":"<img src='/assets/extra_tags/293554/双枪.png'/>双枪",
       "复合兵装":"<img src='/assets/extra_tags/293554/复合兵装.png'/>复合兵装"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "混合":"混合",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
     },
     "阵营":{
       "灰鸦小队·中级":"灰鸦小队·中级",
@@ -57,19 +61,22 @@
       "B":"<img src='/assets/extra_tags/293554/B.png' alt='B' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
+      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型",
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "悬浮镜轮":"<img src='/assets/extra_tags/293554/悬浮镜轮.png'/>悬浮镜轮",
       "权杖":"<img src='/assets/extra_tags/293554/权杖.png'/>权杖",
       "浮游炮":"<img src='/assets/extra_tags/293554/浮游炮.png'/>浮游炮"
     },
-    "标签":{
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷",
+    "效应":{
       "黯衍":"<img src='/assets/extra_tags/293554/黯衍.png'/>黯衍"
     },
     "阵营":{
@@ -83,20 +90,23 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "主物理":"主物理",
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "剑杖":"<img src='/assets/extra_tags/293554/剑杖.png'/>剑杖",
       "弓":"<img src='/assets/extra_tags/293554/弓.png'/>弓",
       "蛇腹剑":"<img src='/assets/extra_tags/293554/蛇腹剑.png'/>蛇腹剑"
     },
-    "标签":{
-      "主物理":"主物理",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+    "效应":{
       "熠光":"熠光",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩"
     },
     "阵营":{
       "清理部队":"<img src='/assets/extra_tags/293554/清理部队.png'/>清理部队"
@@ -107,19 +117,22 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "浮海舶锚":"<img src='/assets/extra_tags/293554/浮海舶锚.png'/>浮海舶锚",
       "火炮":"<img src='/assets/extra_tags/293554/火炮.png'/>火炮",
       "重破锤":"<img src='/assets/extra_tags/293554/重破锤.png'/>重破锤"
     },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+    "效应":{
       "电束":"<img src='/assets/extra_tags/293554/电束.png'/>电束",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
       "黯衍":"<img src='/assets/extra_tags/293554/黯衍.png'/>黯衍"
     },
     "阵营":{
@@ -130,20 +143,23 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "弦剑":"<img src='/assets/extra_tags/293554/弦剑.png'/>弦剑",
       "独域·提琴剑":"<img src='/assets/extra_tags/293554/独域·提琴剑.png'/>独域·提琴剑",
       "笛剑":"<img src='/assets/extra_tags/293554/笛剑.png'/>笛剑"
     },
-    "标签":{
-      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    "效应":{
+      "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰"
     },
     "阵营":{
       "不明":"<img src='/assets/extra_tags/293554/不明.png'/>不明",
@@ -155,19 +171,22 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
+      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "双刃枪":"<img src='/assets/extra_tags/293554/双刃枪.png'/>双刃枪",
       "太刀":"<img src='/assets/extra_tags/293554/太刀.png'/>太刀",
       "旗枪":"<img src='/assets/extra_tags/293554/旗枪.png'/>旗枪"
     },
-    "标签":{
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷",
+    "效应":{
       "黯衍":"<img src='/assets/extra_tags/293554/黯衍.png'/>黯衍"
     },
     "阵营":{
@@ -179,16 +198,17 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "光束铳枪":"<img src='/assets/extra_tags/293554/光束铳枪.png'/>光束铳枪",
       "镰刀":"<img src='/assets/extra_tags/293554/镰刀.png'/>镰刀"
-    },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
     },
     "阵营":{
       "艺术协会":"<img src='/assets/extra_tags/293554/艺术协会.png'/>艺术协会",
@@ -200,15 +220,16 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "铳刃":"<img src='/assets/extra_tags/293554/铳刃.png'/>铳刃",
       "镰刀":"<img src='/assets/extra_tags/293554/镰刀.png'/>镰刀"
-    },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
     },
     "阵营":{
       "突击鹰小队":"<img src='/assets/extra_tags/293554/突击鹰小队.png'/>突击鹰小队"
@@ -219,18 +240,21 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "混合":"混合",
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "大剑":"<img src='/assets/extra_tags/293554/大剑.png'/>大剑",
       "爆能巨剑":"<img src='/assets/extra_tags/293554/爆能巨剑.png'/>爆能巨剑"
     },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "混合":"混合",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "电束":"<img src='/assets/extra_tags/293554/电束.png'/>电束",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    "效应":{
+      "电束":"<img src='/assets/extra_tags/293554/电束.png'/>电束"
     },
     "阵营":{
       "突击鹰小队":"<img src='/assets/extra_tags/293554/突击鹰小队.png'/>突击鹰小队"
@@ -241,17 +265,20 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "拓刀":"<img src='/assets/extra_tags/293554/拓刀.png'/>拓刀",
       "短刀":"<img src='/assets/extra_tags/293554/短刀.png'/>短刀"
     },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
+    "效应":{
       "黯衍":"<img src='/assets/extra_tags/293554/黯衍.png'/>黯衍"
     },
     "阵营":{
@@ -263,18 +290,21 @@
       "B":"<img src='/assets/extra_tags/293554/B.png' alt='B' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "电锯":"<img src='/assets/extra_tags/293554/电锯.png'/>电锯",
       "盾斧":"<img src='/assets/extra_tags/293554/盾斧.png'/>盾斧",
       "超电锯":"<img src='/assets/extra_tags/293554/超电锯.png'/>超电锯"
     },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    "效应":{
+      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧"
     },
     "阵营":{
       "机械教会":"<img src='/assets/extra_tags/293554/机械教会.png'/>机械教会"
@@ -284,16 +314,17 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "独域·龙枪":"<img src='/assets/extra_tags/293554/独域·龙枪.png'/>独域·龙枪",
       "长剑":"<img src='/assets/extra_tags/293554/长剑.png'/>长剑"
-    },
-    "标签":{
-      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
     },
     "阵营":{
       "九龙商会":"<img src='/assets/extra_tags/293554/九龙商会.png'/>九龙商会"
@@ -303,17 +334,20 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "湮灭型":"<img src='/assets/extra_tags/293554/湮灭型.png'/>湮灭型",
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "空":"<img src='/assets/extra_tags/293554/空.png'/>空"
+    },
     "武器类型":{
       "增幅器":"<img src='/assets/extra_tags/293554/增幅器.png'/>增幅器",
       "月轮":"<img src='/assets/extra_tags/293554/月轮.png'/>月轮"
     },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "湮灭型":"<img src='/assets/extra_tags/293554/湮灭型.png'/>湮灭型",
-      "空":"<img src='/assets/extra_tags/293554/空.png'/>空",
-      "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    "效应":{
+      "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱"
     },
     "阵营":{
       "升格者":"<img src='/assets/extra_tags/293554/升格者.png'/>升格者"
@@ -324,16 +358,17 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "协作子机":"<img src='/assets/extra_tags/293554/协作子机.png'/>协作子机",
       "爪刃":"<img src='/assets/extra_tags/293554/爪刃.png'/>爪刃"
-    },
-    "标签":{
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
     },
     "阵营":{
       "三头犬小队":"<img src='/assets/extra_tags/293554/三头犬小队.png'/>三头犬小队"
@@ -343,13 +378,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型"
+    },
+    "属性":{
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火"
+    },
     "武器类型":{
       "独域·链刀":"<img src='/assets/extra_tags/293554/独域·链刀.png'/>独域·链刀"
-    },
-    "标签":{
-      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火"
     },
     "阵营":{
       "不明":"<img src='/assets/extra_tags/293554/不明.png'/>不明"
@@ -359,13 +395,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "独域·回旋龙厄":"<img src='/assets/extra_tags/293554/独域·回旋龙厄.png'/>独域·回旋龙厄"
-    },
-    "标签":{
-      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
     },
     "阵营":{
       "九龙商会":"<img src='/assets/extra_tags/293554/九龙商会.png'/>九龙商会"
@@ -375,13 +412,14 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰"
+    },
     "武器类型":{
       "螳螂刃":"<img src='/assets/extra_tags/293554/螳螂刃.png'/>螳螂刃"
-    },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
     },
     "阵营":{
       "清庭白鹭":"<img src='/assets/extra_tags/293554/清庭白鹭.png'/>清庭白鹭"
@@ -391,13 +429,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗"
+    },
     "武器类型":{
       "独域·大剑":"<img src='/assets/extra_tags/293554/独域·大剑.png'/>独域·大剑"
-    },
-    "标签":{
-      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗"
     },
     "阵营":{
       "突击鹰小队":"<img src='/assets/extra_tags/293554/突击鹰小队.png'/>突击鹰小队"
@@ -408,16 +447,19 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
+      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰"
+    },
     "武器类型":{
       "左轮手枪":"<img src='/assets/extra_tags/293554/左轮手枪.png'/>左轮手枪",
       "枪械组":"<img src='/assets/extra_tags/293554/枪械组.png'/>枪械组"
     },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰",
-      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    "效应":{
+      "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰"
     },
     "阵营":{
       "突击鹰小队":"<img src='/assets/extra_tags/293554/突击鹰小队.png'/>突击鹰小队"
@@ -427,13 +469,14 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰"
+    },
     "武器类型":{
       "拳套":"<img src='/assets/extra_tags/293554/拳套.png'/>拳套"
-    },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
     },
     "阵营":{
       "阿迪莱商业联盟":"<img src='/assets/extra_tags/293554/阿迪莱商业联盟.png'/>阿迪莱商业联盟"
@@ -443,13 +486,14 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    },
+    "属性":{
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火"
+    },
     "武器类型":{
       "双枪":"<img src='/assets/extra_tags/293554/双枪.png'/>双枪"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
     },
     "阵营":{
       "阿迪莱商业联盟":"<img src='/assets/extra_tags/293554/阿迪莱商业联盟.png'/>阿迪莱商业联盟"
@@ -459,16 +503,19 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "枪盾":"<img src='/assets/extra_tags/293554/枪盾.png'/>枪盾",
       "辉光战戟":"<img src='/assets/extra_tags/293554/辉光战戟.png'/>辉光战戟"
     },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    "效应":{
+      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩"
     },
     "阵营":{
       "北极航线联合":"<img src='/assets/extra_tags/293554/北极航线联合.png'/>北极航线联合"
@@ -478,13 +525,14 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "机械臂":"<img src='/assets/extra_tags/293554/机械臂.png'/>机械臂"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
     },
     "阵营":{
       "三头犬小队":"<img src='/assets/extra_tags/293554/三头犬小队.png'/>三头犬小队"
@@ -495,16 +543,19 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
+      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "折扇":"<img src='/assets/extra_tags/293554/折扇.png'/>折扇",
       "琵琶":"<img src='/assets/extra_tags/293554/琵琶.png'/>琵琶"
     },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
-      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    "效应":{
+      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩"
     },
     "阵营":{
       "九龙商会":"<img src='/assets/extra_tags/293554/九龙商会.png'/>九龙商会",
@@ -515,13 +566,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗"
+    },
     "武器类型":{
       "异刃戟":"<img src='/assets/extra_tags/293554/异刃戟.png'/>异刃戟"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
     },
     "阵营":{
       "升格者":"<img src='/assets/extra_tags/293554/升格者.png'/>升格者"
@@ -531,13 +583,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰"
+    },
     "武器类型":{
       "镰刀":"<img src='/assets/extra_tags/293554/镰刀.png'/>镰刀"
-    },
-    "标签":{
-      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无"
     },
     "阵营":{
       "机械教会":"<img src='/assets/extra_tags/293554/机械教会.png'/>机械教会"
@@ -547,13 +600,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型"
+    },
+    "属性":{
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "独域·释能剑":"<img src='/assets/extra_tags/293554/独域·释能剑.png'/>独域·释能剑"
-    },
-    "标签":{
-      "先锋型":"<img src='/assets/extra_tags/293554/先锋型.png'/>先锋型",
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
     },
     "阵营":{
       "寒羊小队":"<img src='/assets/extra_tags/293554/寒羊小队.png'/>寒羊小队"
@@ -563,12 +617,16 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗"
+    },
     "武器类型":{
       "月伞":"<img src='/assets/extra_tags/293554/月伞.png'/>月伞"
     },
-    "标签":{
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+    "效应":{
       "电束":"<img src='/assets/extra_tags/293554/电束.png'/>电束"
     },
     "阵营":{
@@ -579,13 +637,17 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "剪刀":"<img src='/assets/extra_tags/293554/剪刀.png'/>剪刀"
     },
-    "标签":{
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    "效应":{
+      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩"
     },
     "阵营":{
       "圣甲虫小队":"圣甲虫小队"
@@ -595,12 +657,16 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "弓":"<img src='/assets/extra_tags/293554/弓.png'/>弓"
     },
-    "标签":{
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+    "效应":{
       "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰"
     },
     "阵营":{
@@ -611,13 +677,17 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "观测者":"<img src='/assets/extra_tags/293554/观测者.png'/>观测者"
+    },
+    "属性":{
+      "空":"<img src='/assets/extra_tags/293554/空.png'/>空"
+    },
     "武器类型":{
       "钥杖":"<img src='/assets/extra_tags/293554/钥杖.png'/>钥杖"
     },
-    "标签":{
-      "空":"<img src='/assets/extra_tags/293554/空.png'/>空",
-      "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱",
-      "观测者":"<img src='/assets/extra_tags/293554/观测者.png'/>观测者"
+    "效应":{
+      "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱"
     },
     "阵营":{
       "■■■":"<img src='/assets/extra_tags/293554/■■■.png'/>■■■"
@@ -628,17 +698,21 @@
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
+      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗"
+    },
     "武器类型":{
       "战术耳机":"<img src='/assets/extra_tags/293554/战术耳机.png'/>战术耳机",
       "数码战靴":"<img src='/assets/extra_tags/293554/数码战靴.png'/>数码战靴"
     },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
+    "效应":{
       "熠光":"熠光",
-      "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱",
-      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+      "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱"
     },
     "阵营":{
       "工程部队":"<img src='/assets/extra_tags/293554/工程部队.png'/>工程部队"
@@ -648,13 +722,17 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    },
     "武器类型":{
       "动力臂组":"<img src='/assets/extra_tags/293554/动力臂组.png'/>动力臂组"
     },
-    "标签":{
-      "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型",
-      "雷":"<img src='/assets/extra_tags/293554/雷.png'/>雷"
+    "效应":{
+      "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰"
     },
     "阵营":{
       "圣甲虫小队":"圣甲虫小队"
@@ -664,71 +742,37 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火"
+    },
     "武器类型":{
       "战术旋棍":"<img src='/assets/extra_tags/293554/战术旋棍.png'/>战术旋棍"
     },
-    "标签":{
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    "效应":{
+      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧"
     },
     "阵营":{
       "支援部队":"<img src='/assets/extra_tags/293554/支援部队.png'/>支援部队"
-    }
-  },
-  "163820":{
-    "稀有度":{
-      "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
-      "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
-    },
-    "武器类型":{
-      "双枪":"<img src='/assets/extra_tags/293554/双枪.png'/>双枪",
-      "复合兵装":"<img src='/assets/extra_tags/293554/复合兵装.png'/>复合兵装"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "混合":"混合",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
-    },
-    "阵营":{
-      "灰鸦小队·中级":"灰鸦小队·中级",
-      "灰鸦小队·高级":"灰鸦小队·高级"
-    }
-  },
-  "164660":{
-    "稀有度":{
-      "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
-      "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
-    },
-    "武器类型":{
-      "双枪":"<img src='/assets/extra_tags/293554/双枪.png'/>双枪",
-      "复合兵装":"<img src='/assets/extra_tags/293554/复合兵装.png'/>复合兵装"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "混合":"混合",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
-    },
-    "阵营":{
-      "灰鸦小队·中级":"灰鸦小队·中级",
-      "灰鸦小队·高级":"灰鸦小队·高级"
     }
   },
   "169591":{
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗"
+    },
     "武器类型":{
       "聚能剑炮":"<img src='/assets/extra_tags/293554/聚能剑炮.png'/>聚能剑炮"
     },
-    "标签":{
-      "暗":"<img src='/assets/extra_tags/293554/暗.png'/>暗",
-      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    "效应":{
+      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧"
     },
     "阵营":{
       "不明":"<img src='/assets/extra_tags/293554/不明.png'/>不明"
@@ -738,49 +782,36 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "骑枪":"<img src='/assets/extra_tags/293554/骑枪.png'/>骑枪"
     },
-    "标签":{
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    "效应":{
+      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧"
     },
     "阵营":{
       "机械教会":"<img src='/assets/extra_tags/293554/机械教会.png'/>机械教会"
-    }
-  },
-  "189735":{
-    "稀有度":{
-      "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />",
-      "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
-    },
-    "武器类型":{
-      "双枪":"<img src='/assets/extra_tags/293554/双枪.png'/>双枪",
-      "复合兵装":"<img src='/assets/extra_tags/293554/复合兵装.png'/>复合兵装"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "混合":"混合",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
-    },
-    "阵营":{
-      "灰鸦小队·中级":"灰鸦小队·中级",
-      "灰鸦小队·高级":"灰鸦小队·高级"
     }
   },
   "190901":{
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型"
+    },
+    "属性":{
+      "空":"<img src='/assets/extra_tags/293554/空.png'/>空"
+    },
     "武器类型":{
       "裁决镰刃":"<img src='/assets/extra_tags/293554/裁决镰刃.png'/>裁决镰刃"
     },
-    "标签":{
-      "增幅型":"<img src='/assets/extra_tags/293554/增幅型.png'/>增幅型",
-      "空":"<img src='/assets/extra_tags/293554/空.png'/>空",
+    "效应":{
       "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱"
     },
     "阵营":{
@@ -791,13 +822,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
-    "武器类型":{
-      "太刀&大剑-2B专用":"<img src='/assets/extra_tags/293554/太刀&大剑-2B专用.png'/>太刀&大剑-2B专用"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
+    "机体类型":{
       "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
+    "武器类型":{
+      "太刀&大剑-2B专用":"<img src='/assets/extra_tags/293554/太刀&amp;大剑-2B专用.png'/>太刀&amp;大剑-2B专用"
     },
     "阵营":{
       "YoRHa":"<img src='/assets/extra_tags/293554/YoRHa.png'/>YoRHa"
@@ -807,13 +839,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "太刀-9S专用":"<img src='/assets/extra_tags/293554/太刀-9S专用.png'/>太刀-9S专用"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "辅助型":"<img src='/assets/extra_tags/293554/辅助型.png'/>辅助型"
     },
     "阵营":{
       "YoRHa":"<img src='/assets/extra_tags/293554/YoRHa.png'/>YoRHa"
@@ -823,13 +856,14 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "战术枪-A2专用":"<img src='/assets/extra_tags/293554/战术枪-A2专用.png'/>战术枪-A2专用"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
     },
     "阵营":{
       "YoRHa":"<img src='/assets/extra_tags/293554/YoRHa.png'/>YoRHa"
@@ -839,13 +873,14 @@
     "稀有度":{
       "A":"<img src='/assets/extra_tags/293554/A.png' alt='A' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火"
+    },
     "武器类型":{
       "刃炮":"<img src='/assets/extra_tags/293554/刃炮.png'/>刃炮"
-    },
-    "标签":{
-      "无":"<img src='/assets/extra_tags/293554/无.png'/>无",
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
     },
     "阵营":{
       "BLACK★ROCK SHOOTER":"BLACK★ROCK SHOOTER"
@@ -855,13 +890,17 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "火":"<img src='/assets/extra_tags/293554/火.png'/>火"
+    },
     "武器类型":{
       "魔剑":"<img src='/assets/extra_tags/293554/魔剑.png'/>魔剑"
     },
-    "标签":{
-      "火":"<img src='/assets/extra_tags/293554/火.png'/>火",
-      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    "效应":{
+      "焚烧":"<img src='/assets/extra_tags/293554/焚烧.png'/>焚烧"
     },
     "阵营":{
       "DevilMayCry":"DevilMayCry"
@@ -871,13 +910,17 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    },
+    "属性":{
+      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理"
+    },
     "武器类型":{
       "阎魔刀":"<img src='/assets/extra_tags/293554/阎魔刀.png'/>阎魔刀"
     },
-    "标签":{
-      "物理":"<img src='/assets/extra_tags/293554/物理.png'/>物理",
-      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩",
-      "进攻型":"<img src='/assets/extra_tags/293554/进攻型.png'/>进攻型"
+    "效应":{
+      "真意斩":"<img src='/assets/extra_tags/293554/真意斩.png'/>真意斩"
     },
     "阵营":{
       "DevilMayCry":"DevilMayCry"
@@ -887,12 +930,16 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型"
+    },
+    "属性":{
+      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰"
+    },
     "武器类型":{
       "遣光鞭绳":"<img src='/assets/extra_tags/293554/遣光鞭绳.png'/>遣光鞭绳"
     },
-    "标签":{
-      "冰":"<img src='/assets/extra_tags/293554/冰.png'/>冰",
-      "装甲型":"<img src='/assets/extra_tags/293554/装甲型.png'/>装甲型",
+    "效应":{
       "覆冰":"<img src='/assets/extra_tags/293554/覆冰.png'/>覆冰"
     },
     "阵营":{
@@ -903,14 +950,20 @@
     "稀有度":{
       "S":"<img src='/assets/extra_tags/293554/S.png' alt='S' />"
     },
+    "机体类型":{
+      "源质":"<img src='/assets/extra_tags/293554/源质.png'/>源质"
+    },
+    "属性":{
+      "空":"<img src='/assets/extra_tags/293554/空.png'/>空"
+    },
     "武器类型":{
       "纺时之剑":"纺时之剑"
     },
-    "标签":{
-      "源质":"源质",
-      "空":"<img src='/assets/extra_tags/293554/空.png'/>空",
+    "效应":{
       "紊乱":"<img src='/assets/extra_tags/293554/紊乱.png'/>紊乱"
     },
-    "阵营":{}
+    "阵营":{
+      "不明":"<img src='/assets/extra_tags/293554/不明.png'/>不明"
+    }
   }
 }

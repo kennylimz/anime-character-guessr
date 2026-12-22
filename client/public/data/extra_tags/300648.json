@@ -3,60 +3,84 @@
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "104646":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "阿拜多斯高中":"<img src='/assets/extra_tags/300648/阿拜多斯高中.png'/>阿拜多斯高中"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "104647":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
+    "所属":{
+      "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
     },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "104648":{
@@ -64,80 +88,112 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "104649":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "104650":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "前排":"前排"
-    },
     "所属":{
       "阿拜多斯高中":"<img src='/assets/extra_tags/300648/阿拜多斯高中.png'/>阿拜多斯高中"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "104652":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "RG":"<img src='/assets/extra_tags/300648/RG.png'/>RG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "RG":"<img src='/assets/extra_tags/300648/RG.png'/>RG"
     }
   },
   "104754":{
@@ -145,56 +201,80 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "阿拜多斯高中":"<img src='/assets/extra_tags/300648/阿拜多斯高中.png'/>阿拜多斯高中"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "104755":{
     "稀有度":{
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "106190":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "108919":{
@@ -202,38 +282,54 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "109628":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "SRT特殊学院":"<img src='/assets/extra_tags/300648/SRT特殊学院.png'/>SRT特殊学院"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "109659":{
@@ -241,151 +337,215 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MT":"<img src='/assets/extra_tags/300648/MT.png'/>MT"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "MT":"<img src='/assets/extra_tags/300648/MT.png'/>MT"
     }
   },
   "109660":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "山海经高级中学":"<img src='/assets/extra_tags/300648/山海经高级中学.png'/>山海经高级中学"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "109662":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "SRT特殊学院":"<img src='/assets/extra_tags/300648/SRT特殊学院.png'/>SRT特殊学院"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "112157":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "112158":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "114587":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "114588":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "前排":"前排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "114589":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "山海经高级中学":"<img src='/assets/extra_tags/300648/山海经高级中学.png'/>山海经高级中学"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "114590":{
@@ -393,20 +553,28 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
     }
   },
   "114591":{
@@ -414,20 +582,28 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "114592":{
@@ -435,23 +611,31 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
+    "所属":{
+      "阿拜多斯高中":"<img src='/assets/extra_tags/300648/阿拜多斯高中.png'/>阿拜多斯高中"
     },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "阿拜多斯高中":"<img src='/assets/extra_tags/300648/阿拜多斯高中.png'/>阿拜多斯高中"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "114593":{
@@ -459,41 +643,57 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
+    "所属":{
+      "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
     },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
       "前排":"前排",
       "后排":"后排"
     },
-    "所属":{
-      "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "114594":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "114595":{
@@ -501,21 +701,29 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "114596":{
@@ -523,38 +731,54 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "114597":{
     "稀有度":{
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "114598":{
@@ -562,98 +786,138 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
+    "所属":{
+      "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
     },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "114599":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "114600":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "前排":"前排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "114601":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "前排":"前排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "115362":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "115851":{
@@ -661,60 +925,84 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "115852":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "115853":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
+    "所属":{
+      "赤冬联邦学园":"<img src='/assets/extra_tags/300648/赤冬联邦学园.png'/>赤冬联邦学园"
     },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "赤冬联邦学园":"<img src='/assets/extra_tags/300648/赤冬联邦学园.png'/>赤冬联邦学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115854":{
@@ -722,20 +1010,28 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "赤冬联邦学园":"<img src='/assets/extra_tags/300648/赤冬联邦学园.png'/>赤冬联邦学园"
+    },
+    "定位":{
+      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "115855":{
@@ -743,118 +1039,166 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
+    "所属":{
+      "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
     },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "弹力装甲":"<span style='color: #794394;'>弹力装甲</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "弹力装甲":"<span style='color: #794394;'>弹力装甲</span>",
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
     }
   },
   "115856":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "115857":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "115858":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "115859":{
     "稀有度":{
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "中排":"中排"
-    },
     "所属":{
       "瓦尔基里警察学校":"<img src='/assets/extra_tags/300648/瓦尔基里警察学校.png'/>瓦尔基里警察学校"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115860":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "115861":{
@@ -862,275 +1206,395 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
+    "所属":{
+      "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
     },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115862":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115863":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "115864":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "瓦尔基里警察学校":"<img src='/assets/extra_tags/300648/瓦尔基里警察学校.png'/>瓦尔基里警察学校"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "115865":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
     }
   },
   "115866":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "115871":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "中排":"中排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115872":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "115873":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "SRT特殊学院":"<img src='/assets/extra_tags/300648/SRT特殊学院.png'/>SRT特殊学院"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "115874":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "前排":"前排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "115875":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "阿里乌斯分校":"<img src='/assets/extra_tags/300648/阿里乌斯分校.png'/>阿里乌斯分校"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "115876":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "阿里乌斯分校":"<img src='/assets/extra_tags/300648/阿里乌斯分校.png'/>阿里乌斯分校"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "115877":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "赤冬联邦学园":"<img src='/assets/extra_tags/300648/赤冬联邦学园.png'/>赤冬联邦学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
     }
   },
   "115878":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "115880":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "中排":"中排"
-    },
     "所属":{
       "山海经高级中学":"<img src='/assets/extra_tags/300648/山海经高级中学.png'/>山海经高级中学"
+    },
+    "定位":{
+      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "115881":{
@@ -1138,130 +1602,186 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
+    "所属":{
+      "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
     },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115882":{
     "稀有度":{
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "115883":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115884":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "115885":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "115887":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "115888":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "117876":{
@@ -1269,20 +1789,28 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "中排":"中排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>",
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "124955":{
@@ -1290,74 +1818,106 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "125395":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "中排":"中排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "125441":{
     "稀有度":{
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "125917":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "弹力装甲":"<span style='color: #794394;'>弹力装甲</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "弹力装甲":"<span style='color: #794394;'>弹力装甲</span>",
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "128422":{
@@ -1365,19 +1925,27 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援",
-      "后排":"后排"
-    },
     "所属":{
       "阿拜多斯高中":"<img src='/assets/extra_tags/300648/阿拜多斯高中.png'/>阿拜多斯高中"
+    },
+    "定位":{
+      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
+      "载具支援":"<img src='/assets/extra_tags/300648/载具支援.png'/>载具支援"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "132125":{
@@ -1385,20 +1953,28 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "前排":"前排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "132126":{
@@ -1406,20 +1982,28 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "132264":{
@@ -1427,37 +2011,53 @@
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "132265":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "中排":"中排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "132266":{
@@ -1465,41 +2065,57 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
+    "所属":{
+      "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
     },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
+    "定位":{
       "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
       "中排":"中排",
       "后排":"后排"
     },
-    "所属":{
-      "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "132277":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "MG":"<img src='/assets/extra_tags/300648/MG.png'/>MG"
     }
   },
   "132278":{
@@ -1507,364 +2123,524 @@
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />",
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
+    "所属":{
+      "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
     },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
       "前排":"前排",
       "后排":"后排"
     },
-    "所属":{
-      "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    "部队":{
+      "SPECIAL":"SPECIAL",
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>",
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "133767":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "133768":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "前排":"前排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "134300":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "瓦尔基里警察学校":"<img src='/assets/extra_tags/300648/瓦尔基里警察学校.png'/>瓦尔基里警察学校"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "139606":{
     "稀有度":{
       "2星":"<img src='/assets/extra_tags/300648/2星.png' alt='2星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "治疗":"<img src='/assets/extra_tags/300648/治疗.png'/>治疗"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "147114":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "千年科学学园":"<img src='/assets/extra_tags/300648/千年科学学园.png'/>千年科学学园"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "147117":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "阿里乌斯分校":"<img src='/assets/extra_tags/300648/阿里乌斯分校.png'/>阿里乌斯分校"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "147119":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "RL":"<img src='/assets/extra_tags/300648/RL.png'/>RL"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "阿里乌斯分校":"<img src='/assets/extra_tags/300648/阿里乌斯分校.png'/>阿里乌斯分校"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "RL":"<img src='/assets/extra_tags/300648/RL.png'/>RL"
     }
   },
   "147124":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "148587":{
     "稀有度":{
       "1星":"<img src='/assets/extra_tags/300648/1星.png' alt='1星' />"
     },
-    "武器类型":{
-      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "赤冬联邦学园":"<img src='/assets/extra_tags/300648/赤冬联邦学园.png'/>赤冬联邦学园"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "SR":"<img src='/assets/extra_tags/300648/SR.png'/>SR"
     }
   },
   "148588":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "148589":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "赤冬联邦学园":"<img src='/assets/extra_tags/300648/赤冬联邦学园.png'/>赤冬联邦学园"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "148590":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SMG":"<img src='/assets/extra_tags/300648/SMG.png'/>SMG"
     }
   },
   "148591":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "贯通":"<span style='color: #BD8901;'>贯通</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "后排":"后排"
-    },
     "所属":{
       "SRT特殊学院":"<img src='/assets/extra_tags/300648/SRT特殊学院.png'/>SRT特殊学院"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "贯通":"<span style='color: #BD8901;'>贯通</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "148592":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克",
-      "前排":"前排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "坦克":"<img src='/assets/extra_tags/300648/坦克.png'/>坦克"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "SG":"<img src='/assets/extra_tags/300648/SG.png'/>SG"
     }
   },
   "148593":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "FT":"<img src='/assets/extra_tags/300648/FT.png'/>FT"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "前排":"前排"
-    },
     "所属":{
       "格黑娜学园":"<img src='/assets/extra_tags/300648/格黑娜学园.png'/>格黑娜学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "前排":"前排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "FT":"<img src='/assets/extra_tags/300648/FT.png'/>FT"
     }
   },
   "148594":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "三一综合学园":"<img src='/assets/extra_tags/300648/三一综合学园.png'/>三一综合学园"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "特殊装甲":"<span style='color: #226F9B;'>特殊装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "148595":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
-    },
-    "标签":{
-      "神秘":"<span style='color: #226F9B;'>神秘</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出",
-      "中排":"中排"
-    },
     "所属":{
       "百鬼夜行联合学院":"<img src='/assets/extra_tags/300648/百鬼夜行联合学院.png'/>百鬼夜行联合学院"
+    },
+    "定位":{
+      "输出":"<img src='/assets/extra_tags/300648/输出.png'/>输出"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "神秘":"<span style='color: #226F9B;'>神秘</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "AR":"<img src='/assets/extra_tags/300648/AR.png'/>AR"
     }
   },
   "148597":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "重装甲":"<span style='color: #BD8901;'>重装甲</span>",
-      "STRIKER":"<span style='font-style: italic; font-weight: bold;'>STRIKER</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "中排":"中排"
-    },
     "所属":{
       "山海经高级中学":"<img src='/assets/extra_tags/300648/山海经高级中学.png'/>山海经高级中学"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "中排":"中排"
+    },
+    "部队":{
+      "STRIKER":"STRIKER"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "重装甲":"<span style='color: #BD8901;'>重装甲</span>"
+    },
+    "武器类型":{
+      "HG":"<img src='/assets/extra_tags/300648/HG.png'/>HG"
     }
   },
   "10452":{
     "稀有度":{
       "3星":"<img src='/assets/extra_tags/300648/3星.png' alt='3星' />"
     },
-    "武器类型":{
-      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
-    },
-    "标签":{
-      "爆发":"<span style='color: #920008;'>爆发</span>",
-      "轻装甲":"<span style='color: #920008;'>轻装甲</span>",
-      "SPECIAL":"<span style='font-style: italic; font-weight: bold;'>SPECIAL</span>",
-      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助",
-      "后排":"后排"
-    },
     "所属":{
       "其它":"其它"
+    },
+    "定位":{
+      "辅助":"<img src='/assets/extra_tags/300648/辅助.png'/>辅助"
+    },
+    "站位":{
+      "后排":"后排"
+    },
+    "部队":{
+      "SPECIAL":"SPECIAL"
+    },
+    "攻击类型":{
+      "爆发":"<span style='color: #920008;'>爆发</span>"
+    },
+    "防御类型":{
+      "轻装甲":"<span style='color: #920008;'>轻装甲</span>"
+    },
+    "武器类型":{
+      "GL":"<img src='/assets/extra_tags/300648/GL.png'/>GL"
     }
   }
 }

@@ -3,12 +3,16 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
+    "属性":{
       "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
       "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "湮灭":"湮灭",
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭",
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣技能伤害":"共鸣技能伤害",
       "凝滞":"凝滞",
@@ -22,9 +26,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "共鸣解放充能":"共鸣解放充能",
       "快速协奏":"快速协奏",
       "牵引":"牵引"
@@ -34,9 +42,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "主力输出":"主力输出"
     }
   },
@@ -44,9 +56,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "协同攻击":"协同攻击",
       "生存治疗":"生存治疗"
@@ -56,9 +72,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "快速协奏":"快速协奏",
       "普攻伤害加深":"普攻伤害加深"
     }
@@ -67,9 +87,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "共鸣解放伤害":"共鸣解放伤害",
       "协同攻击":"协同攻击",
       "快速协奏":"快速协奏",
@@ -80,9 +104,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "共鸣解放伤害加深":"共鸣解放伤害加深",
       "牵引":"牵引",
       "生存治疗":"生存治疗",
@@ -93,9 +121,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "协同攻击":"协同攻击",
       "生存治疗":"生存治疗"
@@ -105,9 +137,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "快速协奏":"快速协奏",
       "气动伤害加深":"气动伤害加深"
     }
@@ -116,9 +152,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "普攻伤害":"普攻伤害"
     }
@@ -127,9 +167,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "共鸣技能伤害加深":"共鸣技能伤害加深",
       "共鸣解放伤害":"共鸣解放伤害",
       "生存治疗":"生存治疗"
@@ -139,9 +183,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "主力输出":"主力输出"
     }
   },
@@ -149,9 +197,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "快速协奏":"快速协奏",
       "湮灭伤害加深":"湮灭伤害加深"
     }
@@ -160,9 +212,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "共振摧毁":"共振摧毁",
       "协同攻击":"协同攻击",
       "快速协奏":"快速协奏",
@@ -173,9 +229,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣解放伤害":"共鸣解放伤害"
     }
@@ -184,9 +244,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "牵引":"牵引",
       "重击伤害":"重击伤害"
@@ -196,9 +260,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "共鸣技能伤害加深":"共鸣技能伤害加深",
       "共鸣解放伤害加深":"共鸣解放伤害加深",
       "协同攻击":"协同攻击",
@@ -210,9 +278,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣技能伤害":"共鸣技能伤害"
     }
@@ -221,9 +293,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣技能伤害":"共鸣技能伤害",
       "共鸣解放伤害加深":"共鸣解放伤害加深",
@@ -234,9 +310,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "共鸣技能伤害加深":"共鸣技能伤害加深",
       "共鸣解放充能":"共鸣解放充能",
       "冷凝伤害加深":"冷凝伤害加深",
@@ -249,9 +329,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣解放伤害":"共鸣解放伤害"
     }
@@ -260,9 +344,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "牵引":"牵引",
       "生存治疗":"生存治疗"
@@ -272,9 +360,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "共振摧毁":"共振摧毁",
       "共鸣技能伤害":"共鸣技能伤害",
       "协同攻击伤害加深":"协同攻击伤害加深",
@@ -285,9 +377,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "快速协奏":"快速协奏",
       "普攻伤害":"普攻伤害"
@@ -297,9 +393,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣技能伤害加深":"共鸣技能伤害加深",
       "普攻伤害":"普攻伤害"
@@ -309,9 +409,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣技能伤害":"共鸣技能伤害"
     }
@@ -320,9 +424,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "快速协奏":"快速协奏",
       "普攻伤害加深":"普攻伤害加深",
       "湮灭伤害加深":"湮灭伤害加深",
@@ -334,9 +442,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "光噪":"光噪",
       "快速协奏":"快速协奏"
@@ -346,9 +458,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "共鸣技能伤害加深":"共鸣技能伤害加深",
       "普攻伤害":"普攻伤害",
       "热熔伤害加深":"热熔伤害加深",
@@ -359,9 +475,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "共鸣技能伤害加深":"共鸣技能伤害加深",
       "协同攻击":"协同攻击",
       "快速协奏":"快速协奏",
@@ -374,9 +494,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "光噪":"光噪",
       "衍射伤害加深":"衍射伤害加深",
@@ -387,9 +511,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "快速协奏":"快速协奏",
       "牵引":"牵引",
       "风蚀":"风蚀"
@@ -399,9 +527,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "气动伤害加深":"气动伤害加深",
       "牵引":"牵引",
@@ -412,9 +544,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "共鸣解放伤害":"共鸣解放伤害",
       "快速协奏":"快速协奏",
       "普攻伤害加深":"普攻伤害加深",
@@ -425,9 +561,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣技能伤害":"共鸣技能伤害",
       "湮灭伤害加深":"湮灭伤害加深",
@@ -438,9 +578,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "伤害加深":"伤害加深",
       "重击伤害":"重击伤害"
@@ -450,9 +594,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "共鸣解放伤害":"共鸣解放伤害",
       "快速协奏":"快速协奏",
       "生存治疗":"生存治疗",
@@ -463,9 +611,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "重击伤害":"重击伤害"
     }
@@ -474,9 +626,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "声骸技能伤害加深":"声骸技能伤害加深",
       "快速协奏":"快速协奏",
       "重击伤害":"重击伤害"
@@ -486,9 +642,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "共鸣解放伤害":"共鸣解放伤害",
       "生存治疗":"生存治疗",
       "虚湮":"虚湮"
@@ -498,9 +658,13 @@
     "稀有度":{
       "4星":"<img src='/assets/extra_tags/385208/4星.png' alt='4星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "生存治疗":"生存治疗",
       "电磁":"电磁"
@@ -510,9 +674,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "共鸣解放伤害加深":"共鸣解放伤害加深",
       "快速协奏":"快速协奏",
@@ -526,9 +694,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "偏谐值累积效率":"偏谐值累积效率",
       "生存治疗":"生存治疗",
@@ -540,9 +712,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "伤害加深":"伤害加深",
       "共鸣解放伤害":"共鸣解放伤害",
@@ -554,9 +730,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "普攻伤害":"普攻伤害",
       "集谐响应":"集谐响应"
@@ -566,9 +746,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "臂铠":"<img src='/assets/extra_tags/385208/臂铠.png'/>臂铠"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "声骸技能伤害":"声骸技能伤害",
       "牵引":"牵引"
@@ -578,9 +762,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "共鸣解放伤害":"共鸣解放伤害",
       "霜渐":"霜渐"
@@ -590,9 +778,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "共鸣解放伤害":"共鸣解放伤害",
       "快速协奏":"快速协奏",
       "牵引":"牵引",
@@ -605,9 +797,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "声骸技能伤害":"声骸技能伤害",
       "声骸技能伤害加深":"声骸技能伤害加深",
       "快速协奏":"快速协奏",
@@ -619,9 +815,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "湮灭":"湮灭",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "牵引":"牵引",
       "虚湮":"虚湮",
@@ -632,9 +832,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝",
-      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪",
+    "属性":{
+      "冷凝":"<img src='/assets/extra_tags/385208/冷凝.png'/>冷凝"
+    },
+    "武器类型":{
+      "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "生存治疗":"生存治疗",
       "霜渐":"霜渐"
@@ -644,9 +848,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
-      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀",
+    "属性":{
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "集谐响应":"集谐响应"
     }
@@ -655,9 +863,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔",
-      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃",
+    "属性":{
+      "热熔":"<img src='/assets/extra_tags/385208/热熔.png'/>热熔"
+    },
+    "武器类型":{
+      "长刃":"<img src='/assets/extra_tags/385208/长刃.png'/>长刃"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "重击伤害":"重击伤害"
     }
@@ -666,8 +878,10 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
       "音感仪":"<img src='/assets/extra_tags/385208/音感仪.png'/>音感仪"
     }
   },
@@ -675,8 +889,10 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
       "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
     }
   },
@@ -684,9 +900,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "伤害加深":"伤害加深",
       "牵引":"牵引",
       "生存治疗":"生存治疗"
@@ -696,9 +916,13 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "主力输出":"主力输出",
       "普攻伤害加深":"普攻伤害加深",
       "重击伤害":"重击伤害",
@@ -709,14 +933,41 @@
     "稀有度":{
       "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
     },
-    "标签":{
-      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
-      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪",
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电"
+    },
+    "武器类型":{
+      "佩枪":"<img src='/assets/extra_tags/385208/佩枪.png'/>佩枪"
+    },
+    "战斗风格":{
       "快速协奏":"快速协奏",
       "普攻伤害":"普攻伤害",
       "谐度破坏增幅":"谐度破坏增幅",
       "重击伤害加深":"重击伤害加深",
       "骇破响应":"骇破响应"
+    }
+  },
+  "158081":{
+    "稀有度":{
+      "5星":"<img src='/assets/extra_tags/385208/5星.png' alt='5星' />"
+    },
+    "属性":{
+      "导电":"<img src='/assets/extra_tags/385208/导电.png'/>导电",
+      "气动":"<img src='/assets/extra_tags/385208/气动.png'/>气动",
+      "湮灭":"<img src='/assets/extra_tags/385208/湮灭.png'/>湮灭",
+      "衍射":"<img src='/assets/extra_tags/385208/衍射.png'/>衍射"
+    },
+    "武器类型":{
+      "迅刀":"<img src='/assets/extra_tags/385208/迅刀.png'/>迅刀"
+    },
+    "战斗风格":{
+      "主力输出":"主力输出",
+      "共鸣技能伤害":"共鸣技能伤害",
+      "凝滞":"凝滞",
+      "快速协奏":"快速协奏",
+      "生存治疗":"生存治疗",
+      "电磁":"电磁",
+      "风蚀":"风蚀"
     }
   }
 }
