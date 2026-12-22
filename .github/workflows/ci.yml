@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  server-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: server
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: server/package-lock.json
+
+      - run: npm ci
+      - run: npm test
+
+  compose-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DOMAIN_NAME: http://127.0.0.1:8080
+      NGINX_EXTERNAL_PORT: '8080'
+      MONGODB_URI: mongodb://mongo:27017/tags
+      AES_SECRET: ci-test-key
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - run: docker compose config --quiet
+      - run: docker compose up --build --detach
+
+      - name: Check API health
+        shell: bash
+        run: |
+          curl -fsS --retry 12 --retry-delay 2 --retry-connrefused --max-time 5 "$DOMAIN_NAME/api/health" |
+            jq -e '.status == "ok" and .mongodb == "connected"'
+
+      - if: failure()
+        run: docker compose logs --no-color
+
+      - if: always()
+        run: docker compose down --volumes
