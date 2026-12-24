@@ -103,7 +103,7 @@
             "智": "<img src='/assets/extra_tags/365720/智.png'/>智"
         },
         "创伤类型": {
-            "创伤": "<img src='/assets/extra_tags/365720/创伤.png'/>创伤"
+            "创伤": "创伤"
         },
         "定位": {
             "驱散": "驱散",
@@ -134,7 +134,7 @@
             "星": "<img src='/assets/extra_tags/365720/星.png'/>星"
         },
         "创伤类型": {
-            "创伤": "<img src='/assets/extra_tags/365720/创伤.png'/>创伤"
+            "创伤": "创伤"
         },
         "定位": {
             "削弱": "削弱",
@@ -1069,9 +1069,6 @@
         },
         "属性": {
             "星": "<img src='/assets/extra_tags/365720/星.png'/>星"
-        },
-        "创伤类型": {
-            "NaN": "<img src='/assets/extra_tags/365720/nan.png'/>nan"
         },
         "定位": {
             "削弱": "削弱",

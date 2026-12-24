@@ -7,11 +7,13 @@
     },
     "属性": {
       "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数",
-      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
-      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
       "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
+      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
+      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
       "双枪": "<img src='/assets/extra_tags/172168/双枪.png' alt='双枪' />双枪"
@@ -25,11 +27,13 @@
     },
     "属性": {
       "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数",
-      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
       "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
-      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物"
+    },
+    "伤害类型": {
+      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
+      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
       "太刀": "<img src='/assets/extra_tags/172168/太刀.png' alt='太刀' />太刀"
@@ -43,11 +47,13 @@
     },
     "属性": {
       "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数",
-      "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤",
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
-      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
       "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
+      "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤",
+      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
       "重炮": "<img src='/assets/extra_tags/172168/重炮.png' alt='重炮' />重炮"
@@ -61,11 +67,13 @@
     },
     "属性": {
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
-      "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤",
       "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
+      "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物"
+    },
+    "伤害类型": {
+      "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤",
       "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
       "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
-      "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
@@ -79,10 +87,12 @@
     },
     "属性": {
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
+      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
       "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
       "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
-      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
       "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤"
     },
     "武器类型": {
@@ -96,10 +106,12 @@
     },
     "属性": {
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
-      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
+      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
+      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
-      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
       "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤"
     },
     "武器类型": {
@@ -113,8 +125,10 @@
     },
     "属性": {
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
+      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
       "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤",
-      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
@@ -128,11 +142,13 @@
     },
     "属性": {
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
-      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
-      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
-      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
       "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
+      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
+      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
+      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤"
     },
     "武器类型": {
       "太刀": "<img src='/assets/extra_tags/172168/太刀.png' alt='太刀' />太刀"
@@ -145,12 +161,14 @@
     },
     "属性": {
       "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
-      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
       "量子": "<img src='/assets/extra_tags/172168/量子.png' alt='量子' />量子",
-      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
+      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能"
+    },
+    "伤害类型": {
+      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
+      "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤",
       "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤",
-      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
@@ -164,8 +182,10 @@
     },
     "属性": {
       "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
+      "量子": "<img src='/assets/extra_tags/172168/量子.png' alt='量子' />量子"
+    },
+    "伤害类型": {
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
-      "量子": "<img src='/assets/extra_tags/172168/量子.png' alt='量子' />量子",
       "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤"
     },
     "武器类型": {
@@ -177,7 +197,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
+      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能"
+    },
+    "伤害类型": {
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
@@ -189,7 +211,9 @@
       "A": "<img src='/assets/extra_tags/172168/A.png' alt='A' />"
     },
     "属性": {
-      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
+      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
@@ -201,7 +225,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
+      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能"
+    },
+    "伤害类型": {
       "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤",
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
@@ -214,7 +240,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
+      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
       "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤"
     },
     "武器类型": {
@@ -226,7 +254,9 @@
       "A": "<img src='/assets/extra_tags/172168/A.png' alt='A' />"
     },
     "属性": {
-      "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数",
+      "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数"
+    },
+    "伤害类型": {
       "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤"
     },
     "武器类型": {
@@ -238,7 +268,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
+      "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械"
+    },
+    "伤害类型": {
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
@@ -250,7 +282,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数",
+      "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数"
+    },
+    "伤害类型": {
       "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤"
     },
     "武器类型": {
@@ -262,7 +296,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
+      "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物"
+    },
+    "伤害类型": {
       "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤"
     },
     "武器类型": {
@@ -274,7 +310,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数",
+      "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数"
+    },
+    "伤害类型": {
       "雷": "<img src='/assets/extra_tags/172168/雷伤.png' alt='雷伤' />雷伤"
     },
     "武器类型": {
@@ -286,7 +324,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "量子": "<img src='/assets/extra_tags/172168/量子.png' alt='量子' />量子",
+      "量子": "<img src='/assets/extra_tags/172168/量子.png' alt='量子' />量子"
+    },
+    "伤害类型": {
       "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤"
     },
     "武器类型": {
@@ -298,7 +338,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
+      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能"
+    },
+    "伤害类型": {
       "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理"
     },
     "武器类型": {
@@ -310,7 +352,9 @@
       "S": "<img src='/assets/extra_tags/172168/S.png' alt='S' />"
     },
     "属性": {
-      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能",
+      "异能": "<img src='/assets/extra_tags/172168/异能.png' alt='异能' />异能"
+    },
+    "伤害类型": {
       "冰": "<img src='/assets/extra_tags/172168/冰伤.png' alt='冰伤' />冰伤"
     },
     "武器类型": {
@@ -324,11 +368,13 @@
     },
     "属性": {
       "虚数": "<img src='/assets/extra_tags/172168/虚数.png' alt='虚数' />虚数",
-      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
       "生物": "<img src='/assets/extra_tags/172168/生物.png' alt='生物' />生物",
-      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤",
       "机械": "<img src='/assets/extra_tags/172168/机械.png' alt='机械' />机械",
       "量子": "<img src='/assets/extra_tags/172168/量子.png' alt='量子' />量子"
+    },
+    "伤害类型": {
+      "物理": "<img src='/assets/extra_tags/172168/物理.png' alt='物理' />物理",
+      "火": "<img src='/assets/extra_tags/172168/火伤.png' alt='火伤' />火伤"
     },
     "武器类型": {
       "骑枪": "<img src='/assets/extra_tags/172168/骑枪.png' alt='骑枪' />骑枪"
